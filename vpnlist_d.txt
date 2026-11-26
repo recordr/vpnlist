@@ -13,8 +13,6 @@ twimg.com
 pbs.twimg.com
 t.co
 
-broadcom.com
-
 #chatgpt
 chatgpt.com
 openai.com
